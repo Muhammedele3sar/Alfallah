@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+    background-color: #e9ecef; /* Light gray background */
+    color: #58595b;
+}
+
+/* --- Navbar --- */
+.navbar-brand img {
+    height: 40px;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+    color: #ffffff;
+}
+
+/* --- Main Content --- */
+.main-content {
+    display: flex;
+    align-items: center;
+    min-height: calc(100vh - 70px); /* Adjusted for navbar height */
+    padding: 2rem 0;
+}
+
+.main-content .lead {
+    font-size: 1.5rem;
+    color: #6c757d;
+}
+
+/* Responsive */
+@media (max-width: 767.98px) {
+    .main-content .display-4 {
+        font-size: 2.5rem; /* Smaller title on mobile */
+    }
+    .main-content .col-md-6:last-child {
+        margin-top: 2rem; /* Add space between text and image on mobile */
+    }
+}
